@@ -42,7 +42,7 @@ function getFallbackReply(persona, userMessage) {
 export async function generatePersonaReply({ personaId, userMessage, history }) {
   const persona = getPersona(personaId);
   const apiKey = process.env.GEMINI_API_KEY;
-  const model = process.env.GEMINI_MODEL || "gemini-2.0-flash";
+  const model = process.env.GEMINI_MODEL || "gemini-2.5-flash";
 
   if (!apiKey) {
     return {
